@@ -12,7 +12,7 @@ description:
 - [[desenho]]
 - [[pintura]]
 
-# Solto 
+# Glosa
 
 - visita ao msk, v&a & van abbe ‹ [[aqui]]
 

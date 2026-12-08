@@ -12,7 +12,7 @@ description:
 - [[desenho]]
 - [[pintura]]
 
-# Glosa
+# Post scriptum
 
 - visita ao msk, v&a & van abbe ‹ [[aqui]]
 
